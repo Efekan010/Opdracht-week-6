@@ -1,0 +1,223 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #4b2351;
+    color: white;
+}
+
+header {
+    background-color: #c5721a;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.container {
+    padding: 30px;
+    text-align: center;
+}
+
+.inputBox {
+    margin: 20px auto;
+    padding: 10px;
+    width: 250px;
+    border-radius: 5px;
+    border: none;
+}
+
+.bigButton {
+    padding: 25px 45px;
+    font-size: 35px;
+    background: red;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+}
+
+.error {
+    border: 2px solid red !important;
+}
+
+/* Rekeningbeheer dashboard */
+
+.rekening-dashboard {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: white;
+    color: black;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.rekening-dashboard h1,
+.rekening-dashboard h2 {
+    color: #4b2351;
+}
+
+/* Lijst met rekeningen */
+.rekeningen-lijst {
+    margin-top: 30px;
+}
+
+.rekening {
+    background-color: black;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+}
+
+/* Knop nieuwe rekening */
+.nieuwe-rekening-btn {
+    margin-top: 30px;
+    padding: 12px 20px;
+    background-color: #c5721a;
+    border: none;
+    border-radius: 5px;
+    color: black;
+    cursor: pointer;
+}
+
+.nieuwe-rekening-btn:hover {
+    opacity: 0.9;
+}
+
+/* ===== Overschrijving ===== */
+
+.overschrijving-box {
+    max-width: 450px;
+    margin: 40px auto;
+    background-color: white;
+    color: black;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.overschrijving-box h1 {
+    color: #0066ff;
+    margin-bottom: 20px;
+}
+
+.overschrijving-box label {
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.overschrijving-box select,
+.overschrijving-box input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.overschrijven-btn {
+    margin-top: 20px;
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.overschrijven-btn:hover {
+    background-color: #005fcc;
+}
+
+.succes-bericht {
+    margin-top: 15px;
+    color: green;
+    font-weight: bold;
+}
+
+.fout-bericht {
+    margin-top: 15px;
+    color: red;
+    font-weight: bold;
+}
+
+.succes-afbeelding {
+    margin-top: 10px;
+    width: 80px;
+    display: none;
+}
+
+/* Transactie Geschiedenis */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+.container {
+    width: 600px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.filters select,
+.filters input,
+.filters button {
+    padding: 5px;
+}
+
+.transactie {
+    border-top: 1px solid #ddd;
+    padding: 10px 0;
+    color: black;
+}
+
+/* BELEGGINGEN */
+
+
+h1{
+    color: black;
+}
+
+h3{
+    color: black;
+}
+
+select {
+    width: 20%;
+    padding: 5px;
+}
+
+label{
+    color: black;
+}
+
+h4{
+    color: black;
+}
